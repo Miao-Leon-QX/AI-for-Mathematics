@@ -1,0 +1,11 @@
+test_domain (test_a351871.A351871Tests.test_domain) ... ok
+test_full_scan (test_a351871.A351871Tests.test_full_scan) ... ok
+test_gap_and_odd_cap (test_a351871.A351871Tests.test_gap_and_odd_cap) ... ok
+test_increase_by_one (test_a351871.A351871Tests.test_increase_by_one) ... ok
+test_ordered_state (test_a351871.A351871Tests.test_ordered_state) ... ok
+test_outside_hypotheses (test_a351871.A351871Tests.test_outside_hypotheses) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.013s
+
+OK

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this proof and its accompanying software when using the archive."
+type: software
+title: "Fixed Gaps in the Adjacent Totient Equation of OEIS A092506"
+authors:
+  - given-names: Qixin
+    family-names: Miao
+    orcid: "https://orcid.org/0009-0003-8664-632X"
+keywords:
+  - "OEIS A092506"
+  - "Euler's totient function"
+  - "cototient"
+  - "divisor sums"
+  - "formal verification"
+  - "Lean 4"
+version: "1.0.0"

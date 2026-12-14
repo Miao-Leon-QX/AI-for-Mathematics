@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software archive and its version when using the proof or the scripts."
+title: "Prime-Power Inversions at Finitely Many Prescribed Offsets in OEIS A140831"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Qixin
+    family-names: Miao
+    orcid: "https://orcid.org/0009-0003-8664-632X"
+url: "https://github.com/lefttosolve2/open-math-agents/pull/7962#issuecomment-7627424765"
+keywords:
+  - "OEIS A140831"
+  - "prime-power inversions"
+  - "Chinese remainder theorem"
+  - "Lean 4"
+  - "formal verification"
+  - "Python"
+  - "AI-assisted mathematics"

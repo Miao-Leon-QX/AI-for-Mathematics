@@ -1,0 +1,32 @@
+{
+  "strict_lower_bound": 1000000000,
+  "residue": 696856296,
+  "modulus": 901800900,
+  "start": 1598657196,
+  "terms": [
+    {
+      "offset": 0,
+      "n": 1598657196,
+      "p": 2,
+      "q": 3,
+      "maximal_p_power": 4,
+      "maximal_q_power": 3
+    },
+    {
+      "offset": 4,
+      "n": 1598657200,
+      "p": 5,
+      "q": 7,
+      "maximal_p_power": 25,
+      "maximal_q_power": 7
+    },
+    {
+      "offset": 7,
+      "n": 1598657203,
+      "p": 11,
+      "q": 13,
+      "maximal_p_power": 121,
+      "maximal_q_power": 13
+    }
+  ]
+}

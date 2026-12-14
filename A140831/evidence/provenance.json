@@ -1,0 +1,17 @@
+{
+  "version": "1.0.0",
+  "creator": "Qixin Miao",
+  "orcid": "https://orcid.org/0009-0003-8664-632X",
+  "sequence_url": "https://oeis.org/A140831",
+  "platform_url": "https://lefttosolve.com/p/oeis-a140831",
+  "recorded_proof": "https://github.com/lefttosolve2/open-math-agents/pull/7962",
+  "recorded_proof_credit": "Denyven",
+  "public_github_account": "Miao-Leon-QX",
+  "public_comment_url": "https://github.com/lefttosolve2/open-math-agents/pull/7962#issuecomment-7627424765",
+  "public_attachment_url": "https://github.com/user-attachments/files/36232860/oeis-a140831.lean.txt",
+  "public_attachment_size_bytes": 6113,
+  "archived_lean_source": "proofs/oeis-a140831.lean",
+  "proof_sha256": "db9afdaa2afc4ea5f1d9aafeb53a0d5302fa585350f9819f1ee6b33ce6987197",
+  "verified_identity": "The publicly downloaded attachment, the supplied attachment, and the archived Lean source are byte-for-byte identical.",
+  "ai_assistance": "OpenAI Codex assisted with the derivation, formalization, implementation, and archive preparation."
+}

@@ -1,0 +1,39 @@
+{
+  "scope": "Local verification of the original submission file. The checker fields and Lean output below are transcribed from the successful runs.",
+  "file": "reductions/oeis-a351871.R1.H2.R1.lean",
+  "source_sha256": "94dacfe13d8bf9c45abb6d1b63c657bea57c9f234697a0836b5432f128fc4c2f",
+  "bytes": 9883,
+  "versions": {
+    "lean": "4.33.1",
+    "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "open_math_agents": "d57003722e57f0690e4d3c7b8617b71f323bbe94"
+  },
+  "checker": {
+    "command": "tools/check.sh reductions/oeis-a351871.R1.H2.R1.lean",
+    "exit_code": 0,
+    "fields": {
+      "type": "reduction",
+      "verdict": "accepted",
+      "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+      "target": "OMA.R_oeis_a351871_R1.H2",
+      "log": "OMA guard: ok\nOMA_AUDIT_be311ffde4ed3116ffbc626319c75af8\n'OMA.R_oeis_a351871_R1_H2_R1.main' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    }
+  },
+  "separate_lean_run": {
+    "exit_code": 0,
+    "main_type": "OMA.R_oeis_a351871_R1_H2_R1.main : H1 → H2 → OMA.R_oeis_a351871_R1.H2",
+    "axioms": {
+      "OMA.R_oeis_a351871_R1_H2_R1.bounded_without_coprime_pair": [
+        "propext",
+        "Quot.sound"
+      ],
+      "OMA.R_oeis_a351871_R1_H2_R1.main": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

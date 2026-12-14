@@ -1,0 +1,6 @@
+'A140831Patterns.congruence_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A140831Patterns.pattern_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A140831Patterns.runs_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A140831ArchiveAudit.three_consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A140831ArchiveAudit.spaced_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

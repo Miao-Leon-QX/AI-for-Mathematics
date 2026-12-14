@@ -1,0 +1,21 @@
+{
+  "project": "OEIS A092506",
+  "version": "1.0.0",
+  "author": "Qixin Miao",
+  "orcid": "https://orcid.org/0009-0003-8664-632X",
+  "github_account": "Miao-Leon-QX",
+  "comment_url": "https://github.com/lefttosolve2/open-math-agents/pull/7834#issuecomment-7655245235",
+  "comment_created_utc": "2026-12-12T16:08:02Z",
+  "comment_updated_utc_when_retrieved": "2026-12-12T16:08:02Z",
+  "attachment_url": "https://github.com/user-attachments/files/36263687/A092506_Lean_Proof.txt",
+  "attachment_name": "A092506_Lean_Proof.txt",
+  "retrieved_on_asia_shanghai": "2026-12-13",
+  "proof_path": "proofs/oeis-a092506.lean",
+  "bytes": 11422,
+  "sha256": "3713690ec1b6e75015d177e72449f30596af318903727bdc403fc7e5604c5b62",
+  "github_download_matches_packaged_proof_byte_for_byte": true,
+  "verification_scope": "The GitHub comment disseminates the proof. The local project checker tests the original statement. The two direct Lean audits cover the selected declarations and signed identities.",
+  "prior_solution": "https://github.com/lefttosolve2/open-math-agents/pull/7834",
+  "problem_record": "https://lefttosolve.com/p/oeis-a092506",
+  "ai_assistance": "OpenAI Codex assisted with derivation, formalization, programming, verification and preparation of the documentation."
+}

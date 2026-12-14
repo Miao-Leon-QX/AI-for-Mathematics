@@ -1,0 +1,140 @@
+{
+  "proof": "proofs/oeis-a092506.lean",
+  "proof_sha256": "3713690ec1b6e75015d177e72449f30596af318903727bdc403fc7e5604c5b62",
+  "statement": "statements/oeis-a092506.lean",
+  "statement_sha256": "1651b81e14b93eecfea22133cf4872ad86d4b5af72bc15d24fe9fbbdbd846089",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_commit": "d57003722e57f0690e4d3c7b8617b71f323bbe94",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "target": "OMA.S_oeis_a092506.main",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "type": "proof",
+  "polarity": "proof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker_exit_status": 0,
+  "direct_audit": {
+    "A092506.totient_add_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.composite_le_cost_sq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.even_balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.balance": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.pair_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.odd_gap_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.even_gap_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.gap_zero_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.gap_one_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.bounded_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.odd_gap_three_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A092506.gap_six_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "signed_integer_audit": {
+    "exit_status": 0,
+    "supplement_sha256": "5eb2b6150ee352d46ed16e2b517b1c8f5a76bc0561e633b3f8be5be039185ff4",
+    "combined_sha256": "5a72c5e5c0ee1c378463a3bde5faca854bee222ce10df5f294c4e1dbec064160",
+    "declarations": {
+      "A092506UploadAudit.signed_gap": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.C_eq_cost": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.odd_identity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.even_identity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.gap_zero": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.gap_one": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.odd_gap_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.general_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "A092506UploadAudit.gap_six": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}

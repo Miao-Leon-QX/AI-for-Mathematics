@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the accompanying software or its Lean proofs."
+title: "AI for Math: Lean-Verified Proofs and Python Explorations"
+type: software
+version: 0.1.0
+authors:
+  - given-names: "Qixin"
+    family-names: "Miao"
+    orcid: "https://orcid.org/0009-0003-8664-632X"
+keywords: ["Lean 4", "AI-assisted mathematics", "formal verification", "integer sequences", "OEIS A351871", "Python"]
+abstract: >-
+  A versioned collection of AI-assisted mathematical arguments with executable
+  Python examples and reproducible Lean proofs. The first entry gives an
+  algebraic derivation of a one-step odd upper bound for OEIS A351871,
+  characterizes exactly when the larger input is exceeded, and includes the
+  original conditional reduction with its project-checker verdict.

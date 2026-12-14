@@ -1,0 +1,48 @@
+{
+  "limit": 100000,
+  "composites": 90407,
+  "single_prime_composites": 108,
+  "prime_square_updates": 45151,
+  "updates_with_q_dividing_m": 17466,
+  "power_cases": 407,
+  "constructed_and_recounted": 58,
+  "explicit_examples": [
+    {
+      "m": 13189,
+      "factors": [
+        [
+          11,
+          2
+        ],
+        [
+          109,
+          1
+        ]
+      ],
+      "omega": 2,
+      "divisor_count": 6,
+      "value": 10
+    },
+    {
+      "m": 4761229,
+      "factors": [
+        [
+          11,
+          2
+        ],
+        [
+          19,
+          2
+        ],
+        [
+          109,
+          1
+        ]
+      ],
+      "omega": 3,
+      "divisor_count": 18,
+      "value": 10
+    }
+  ],
+  "discrepancies": 0
+}

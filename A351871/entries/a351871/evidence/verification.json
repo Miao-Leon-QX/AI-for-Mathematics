@@ -1,0 +1,48 @@
+{
+  "collection_version": "0.1.0",
+  "verification_date": "2026-12-11",
+  "entry": "a351871",
+  "python_version": "3.12.16",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "git_revisions": {
+    "mathlib4": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "open-math-agents": "d57003722e57f0690e4d3c7b8617b71f323bbe94",
+    "formal-conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+  },
+  "commands": {
+    "lean": "python3 scripts/verify_lean.py [--work-dir DIRECTORY]",
+    "python_tests": "python3 -m unittest discover -s tests -v",
+    "python_scan": "python3 -m ai_for_math a351871 scan --limit 100"
+  },
+  "lean_run_exit_status": 0,
+  "standalone_declarations": [
+    "AIForMath.A351871.difference_identity",
+    "AIForMath.A351871.bound_and_overshoot_iff",
+    "AIForMath.A351871.preserves_odd_cap"
+  ],
+  "standalone_audit": "a351871-standalone-lean.txt",
+  "official_checker": {
+    "output": "official-verdict.json",
+    "verdict": "accepted",
+    "type": "reduction",
+    "main": "OMA.R_oeis_a351871_R1_H2_R1.main",
+    "target": "OMA.R_oeis_a351871_R1.H2",
+    "number_of_open_hypotheses": 2,
+    "scope": "Local execution of the pinned upstream checker on the original source."
+  },
+  "definition_bridge": {
+    "output": "bridge-lean.txt",
+    "theorem": "AIForMath.A351871.nextTerm_eq_official",
+    "proof": "rfl",
+    "axioms": []
+  },
+  "completion_marker": "completed.txt",
+  "source_sha256": {
+    "entries/a351871/original/oeis-a351871.R1.H2.R1.lean": "94dacfe13d8bf9c45abb6d1b63c657bea57c9f234697a0836b5432f128fc4c2f",
+    "lean/AIMath/A351871/OneStep.lean": "8e1bb78342c930b9fb31ad780982474a3dc67f33bdcbc2cc007babbad775a77f",
+    "lean/AuditA351871.lean": "039833e4c51d9979c93ea41bafc02b33b2d0a7c71e99b44b9c4020f1e3de950d",
+    "entries/a351871/original/BridgeAudit.lean": "cc689b8a6af0322774328cbfa7838c1305bfd89e7f4324fc3f4ad17ac9393626",
+    "scripts/verify_lean.py": "928c770b2d7bc209378ace418ba5d5d3a3490cb5f909ff3c87718e767974a7c4"
+  },
+  "original_public_attachment": "https://github.com/user-attachments/files/36189734/oeis-a351871.R1.H2.R1.lean.txt"
+}

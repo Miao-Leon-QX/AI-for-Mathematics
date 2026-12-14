@@ -1,0 +1,26 @@
+{
+  "interval_inclusive": [
+    2,
+    1000000
+  ],
+  "totient_values_compared_with_direct_gcd_count": 1000,
+  "integers_checked": 999999,
+  "gap_zero_solutions_in_interval": [
+    2,
+    3,
+    5,
+    17,
+    257,
+    65537
+  ],
+  "gap_one_count_in_interval": 4330,
+  "odd_gap_three_solutions_in_interval": [
+    19
+  ],
+  "gap_six_solutions_in_interval": [
+    26,
+    37
+  ],
+  "cases_above_uniform_threshold": 18446,
+  "disagreements": 0
+}

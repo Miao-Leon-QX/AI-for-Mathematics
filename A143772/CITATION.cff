@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Please cite the software and the accompanying mathematical note.
+type: software
+title: The Range of Complementary Divisor-Sum GCDs at a Prescribed Number of Distinct
+  Prime Factors
+version: 1.0.0
+authors:
+- given-names: Qixin
+  family-names: Miao
+  orcid: https://orcid.org/0009-0003-8664-632X
+keywords:
+- OEIS A143772
+- OEIS A143771
+- divisor sums
+- prime factors
+- arithmetic progressions
+- Lean 4
+- formal verification

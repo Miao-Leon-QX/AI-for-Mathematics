@@ -1,0 +1,102 @@
+{
+  "proof": "proofs/oeis-a143772.lean",
+  "proof_sha256": "a2cda0bbd8f2dc929231bc494ef4a99a09993aad0918ad4c3060b0209186409a",
+  "statement": "statements/oeis-a143772.lean",
+  "statement_sha256": "7616e5efc84bc585898e5a5ab30434c4f7dae31af1a8ac5294252daca07062a0",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_commit": "d57003722e57f0690e4d3c7b8617b71f323bbe94",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "target": "OMA.S_oeis_a143772.main",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "type": "proof",
+  "polarity": "proof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker_exit_status": 0,
+  "direct_audit": {
+    "A143772.criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.squares_mul": [
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.square_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.squares_prime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.prime_square_update": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.prime_value": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.odd_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.even_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.range_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.seed_prime": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.even_seed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.extend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.prescribed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.one_factor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A143772.one_factor_beyond": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "a351871",
+    "title": "Odd upper bounds and the exact condition for a one-step increase",
+    "python_module": "ai_for_math.a351871",
+    "entry_directory": "entries/a351871",
+    "lean_module": "AIMath.A351871.OneStep",
+    "audit_file": "AuditA351871.lean",
+    "audited_declarations": [
+      "AIForMath.A351871.difference_identity",
+      "AIForMath.A351871.bound_and_overshoot_iff",
+      "AIForMath.A351871.preserves_odd_cap"
+    ],
+    "public_comment": "https://github.com/lefttosolve2/open-math-agents/pull/216707#issuecomment-7605357170"
+  }
+]

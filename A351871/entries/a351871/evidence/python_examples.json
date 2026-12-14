@@ -1,0 +1,77 @@
+[
+  {
+    "input": [
+      4,
+      6
+    ],
+    "m": 4,
+    "M": 6,
+    "g": 2,
+    "z": 7,
+    "next_pair": [
+      6,
+      7
+    ],
+    "identity_left": 0,
+    "product_summand": 0,
+    "gap_summand": 0,
+    "identity_right": 0,
+    "identity_holds": true,
+    "bound_applies": true,
+    "smallest_common_odd_cap": 7,
+    "odd_cap_preserved": true,
+    "at_most_M_plus_one": true,
+    "exceeds_M": true,
+    "overshoot_criterion": true
+  },
+  {
+    "input": [
+      6,
+      10
+    ],
+    "m": 6,
+    "M": 10,
+    "g": 2,
+    "z": 10,
+    "next_pair": [
+      10,
+      10
+    ],
+    "identity_left": 2,
+    "product_summand": 0,
+    "gap_summand": 2,
+    "identity_right": 2,
+    "identity_holds": true,
+    "bound_applies": true,
+    "smallest_common_odd_cap": 11,
+    "odd_cap_preserved": true,
+    "at_most_M_plus_one": true,
+    "exceeds_M": false,
+    "overshoot_criterion": false
+  },
+  {
+    "input": [
+      3,
+      9
+    ],
+    "m": 3,
+    "M": 9,
+    "g": 3,
+    "z": 7,
+    "next_pair": [
+      9,
+      7
+    ],
+    "identity_left": 9,
+    "product_summand": 6,
+    "gap_summand": 3,
+    "identity_right": 9,
+    "identity_holds": true,
+    "bound_applies": true,
+    "smallest_common_odd_cap": 9,
+    "odd_cap_preserved": true,
+    "at_most_M_plus_one": true,
+    "exceeds_M": false,
+    "overshoot_criterion": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "limit": 100,
+  "distinct_unordered_pairs": 4950,
+  "eligible_pairs": 1907,
+  "eligible_with_odd_max": 444,
+  "observed_overshoots": 49,
+  "predicted_overshoots": 49,
+  "identity_failures": 0,
+  "odd_cap_failures": 0,
+  "M_plus_one_failures": 0,
+  "overshoot_criterion_failures": 0,
+  "all_checks_pass": true
+}
