@@ -1,2 +1,29 @@
-# AI-for-Mathematics
-AI-assisted mathematical discovery, alternative proofs, theorem generalizations and formal verification with Lean 4 and Python.
+# AI for Mathematics
+
+**Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Miao-Leon-QX)
+
+This repository collects Lean 4 formalizations of problems in elementary number theory. Each folder contains a mathematical note, proof sources, Python examples and local verification records.
+
+## Projects
+
+| OEIS | Contribution | Result | Files |
+| --- | --- | --- | --- |
+| [A351871](A351871/) | `Alternative Proof` | A sharp one-step bound for a gcd recurrence and its equality criterion | [Lean](A351871/lean/AIMath/A351871/OneStep.lean) · [Note](A351871/entries/a351871/A351871_Proof_Notes.pdf) |
+| [A140831](A140831/) | `Generalization` | Prime-power inversions at any finite set of prescribed offsets | [Lean](A140831/proofs/oeis-a140831.lean) · [Note](A140831/docs/A140831_Technical_Note.pdf) |
+| [A092506](A092506/) | `Generalization` | Fixed gaps in the adjacent totient equation and the exact solutions at gap six | [Lean](A092506/proofs/oeis-a092506.lean) · [Note](A092506/docs/A092506_Technical_Note.pdf) |
+| [A143772](A143772/) | `Generalization` | A refined range classification for each prescribed number of distinct prime factors | [Lean](A143772/proofs/oeis-a143772.lean) · [Note](A143772/docs/A143772_Technical_Note.pdf) |
+
+## Reproducing the results
+
+Open a project folder and follow its README from that directory. The Python examples use the standard library. The formal checks use Lean 4.33.1 and the dependencies documented for each project.
+
+The one-step results for A351871 are proved independently. The separate reduction of the orbit problem retains two hypotheses. For the other projects, the archived local checker verdicts concern the original statements. The additional theorems were checked directly in Lean.
+
+## Public discussions
+
+- [A351871 · One-step bound](https://github.com/lefttosolve2/open-math-agents/pull/216707#issuecomment-7605357170)
+- [A140831 · Prescribed offsets](https://github.com/lefttosolve2/open-math-agents/pull/7962#issuecomment-7627424765)
+- [A092506 · Fixed totient gaps](https://github.com/lefttosolve2/open-math-agents/pull/7834#issuecomment-7655245235)
+- [A143772 · Range by number of distinct prime factors](https://github.com/lefttosolve2/open-math-agents/pull/8248#issuecomment-7702847952)
+
+The accompanying notes identify the earlier results and their authors. OpenAI Codex assisted with the derivations, formalizations and computational checks.
