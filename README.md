@@ -26,6 +26,6 @@ The one-step results for A351871 are proved independently. The separate reductio
 - [A140831 · Prescribed offsets](https://github.com/lefttosolve2/open-math-agents/pull/7962#issuecomment-7627424765)
 - [A092506 · Fixed totient gaps](https://github.com/lefttosolve2/open-math-agents/pull/7834#issuecomment-7655245235)
 - [A143772 · Range by number of distinct prime factors](https://github.com/lefttosolve2/open-math-agents/pull/8248#issuecomment-7702847952)
-- - [A005590 · First occurrences and dyadic multiplicities of adjacent pairs](https://github.com/lefttosolve2/open-math-agents/pull/27204#issuecomment-7804722280)
+- [A005590 · First occurrences and dyadic multiplicities of adjacent pairs](https://github.com/lefttosolve2/open-math-agents/pull/27204#issuecomment-7804722280)
 
 The accompanying notes identify the earlier results and their authors. OpenAI Codex assisted with the derivations, formalizations and computational checks.
