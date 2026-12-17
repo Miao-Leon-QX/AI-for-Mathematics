@@ -1,0 +1,9 @@
+{
+  "source": "https://oeis.org/A005590/b005590.txt",
+  "indices": [
+    0,
+    10000
+  ],
+  "values_compared": 10001,
+  "mismatches": 0
+}

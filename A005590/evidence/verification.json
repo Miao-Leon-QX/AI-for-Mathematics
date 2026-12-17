@@ -1,0 +1,313 @@
+{
+  "proof": "proofs/oeis-a005590.lean",
+  "proof_sha256": "8bffbb06b643db27bb463cc3a4a6f93eac34541dce2dc2ce8c9afab1e1f0d9d0",
+  "statement": "statements/oeis-a005590.lean",
+  "statement_sha256": "19beea352c6d5b77b5025720d0216e744e24735f2b6f07ed3df0935f7050aa69",
+  "lean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "open_math_agents_commit": "f36d127198e8a275491364639c32efa3877da749",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "target": "OMA.S_oeis_a005590.main",
+  "theorem": "OMA.solution",
+  "verdict": "accepted",
+  "type": "proof",
+  "polarity": "proof",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "checker_exit_status": 0,
+  "direct_audit": {
+    "SignedFibers.bit0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.bit1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.left": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.right": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.no_01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.pair_11": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sparse_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.triple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.adjacent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.split_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.hits_succ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.coeff_F": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.outside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.boundary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.flip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.descent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.P_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.D_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.phase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.same_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.delayed_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.trace_facts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.path": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.law_step": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.law_shift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.law_grow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.seed_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.signed_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.B_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.law_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sign_delay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.classified": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.lift_opening": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.opening": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.occurs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.adjacent_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.identify": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.reconstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.shifted_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sharpness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.pair_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.pair_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.pair_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.erase_ones": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.separated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.fib0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.fib01": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sparse_form": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.canonical": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sparse_inj": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.first_visit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sparse_rec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.sparse_fib": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SignedFibers.distinct_pairs": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OMA.solution": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the version of the formal proof and technical note used."
+title: "First Occurrences and Dyadic Multiplicities of Adjacent Pairs in A005590"
+type: software
+authors:
+  - family-names: Miao
+    given-names: Qixin
+version: 1.0.0
+keywords: ["OEIS A005590", "signed Stern recurrence", "formal power series", "Lean 4", "first occurrences"]

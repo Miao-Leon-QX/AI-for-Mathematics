@@ -1,0 +1,179 @@
+{
+  "max_width": 16,
+  "directly_enumerated_starting_indices": 65536,
+  "first_visit_tests": 65536,
+  "distinct_counts_by_width": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    13,
+    21,
+    34,
+    55,
+    89,
+    144,
+    233,
+    377,
+    610,
+    987,
+    1597,
+    2584
+  ],
+  "distinct_observed_pairs": 2584,
+  "pairs_tested": 2934,
+  "coefficient_comparisons": 49878,
+  "phase_comparisons": 4913,
+  "sharpness_examples": 10,
+  "mismatches": 0,
+  "examples": [
+    {
+      "pair": [
+        2,
+        -1
+      ],
+      "onset_and_depth": [
+        6,
+        3
+      ],
+      "widths_0_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        5,
+        6,
+        17,
+        23,
+        50
+      ]
+    },
+    {
+      "pair": [
+        3,
+        2
+      ],
+      "onset_and_depth": [
+        6,
+        3
+      ],
+      "widths_0_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        5,
+        6,
+        17,
+        23,
+        50
+      ]
+    },
+    {
+      "pair": [
+        1,
+        -1
+      ],
+      "onset_and_depth": [
+        3,
+        2
+      ],
+      "widths_0_to_12": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        4,
+        5,
+        12,
+        17,
+        33,
+        50,
+        88,
+        138
+      ]
+    },
+    {
+      "pair": [
+        2,
+        1
+      ],
+      "onset_and_depth": [
+        5,
+        2
+      ],
+      "widths_0_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        4,
+        5,
+        12,
+        17,
+        33,
+        50
+      ]
+    },
+    {
+      "pair": [
+        1,
+        -3
+      ],
+      "onset_and_depth": [
+        5,
+        4
+      ],
+      "widths_0_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        6,
+        7,
+        23,
+        30,
+        73,
+        103
+      ]
+    },
+    {
+      "pair": [
+        2,
+        -2
+      ],
+      "onset_and_depth": null,
+      "widths_0_to_12": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
