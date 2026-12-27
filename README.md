@@ -13,6 +13,7 @@ This repository collects Lean 4 formalizations of problems in elementary number 
 | [A092506](A092506/) | `Generalization` | Fixed gaps in the adjacent totient equation and the exact solutions at gap six | [Lean](A092506/proofs/oeis-a092506.lean) · [Note](A092506/docs/A092506_Technical_Note.pdf) |
 | [A143772](A143772/) | `Generalization` | A refined range classification for each prescribed number of distinct prime factors | [Lean](A143772/proofs/oeis-a143772.lean) · [Note](A143772/docs/A143772_Technical_Note.pdf) |
 | [A005590](A005590/) | `Structural Characterization` | First occurrences of signed adjacent pairs and sharp reconstruction of their dyadic counts | [Lean](A005590/proofs/A005590Mathlib.lean) · [Note](A005590/docs/A005590_Technical_Note.pdf) |
+| [A014577](A014577/) | `Structural Characterization` | Finite Hamming spectra and the sharp phase-recovery threshold for the regular paperfolding word | [Lean](A014577/proofs/Paperfolding.lean) · [Note](A014577/README.md) |
 
 ## Reproducing the results
 
@@ -27,5 +28,6 @@ The one-step results for A351871 are proved independently. The separate reductio
 - [A092506 · Fixed totient gaps](https://github.com/lefttosolve2/open-math-agents/pull/7834#issuecomment-7655245235)
 - [A143772 · Range by number of distinct prime factors](https://github.com/lefttosolve2/open-math-agents/pull/8248#issuecomment-7702847952)
 - [A005590 · First occurrences and dyadic multiplicities of adjacent pairs](https://github.com/lefttosolve2/open-math-agents/pull/27204#issuecomment-7804722280)
+- [A014577 · Finite Hamming spectra and sharp phase recovery](https://github.com/lefttosolve2/open-math-agents/pull/42641#issuecomment-8122366782)
 
 The accompanying notes identify the earlier results and their authors. OpenAI Codex assisted with the derivations, formalizations and computational checks.
