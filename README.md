@@ -1,6 +1,7 @@
 # AI for Mathematics
 
 **Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Miao-Leon-QX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25689679.svg)](https://doi.org/10.5281/zenodo.25689679)
 
 This repository collects Lean 4 formalizations of results in number theory and combinatorics on words. Each folder contains a mathematical note, proof sources, Python examples and local verification records.
 
