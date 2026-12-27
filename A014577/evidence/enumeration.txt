@@ -1,0 +1,349 @@
+Matching OEIS terms 10001
+{
+  "cases": [
+    {
+      "k": 3,
+      "m": 1,
+      "length": 32,
+      "width": 2,
+      "bands": [
+        [
+          14,
+          18
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "min_cross_phase": 10,
+      "max_errors": 4,
+      "collisions": [
+        [
+          0,
+          2,
+          14
+        ]
+      ],
+      "distinct_start_pairs": 18336
+    },
+    {
+      "k": 3,
+      "m": 2,
+      "length": 64,
+      "width": 2,
+      "bands": [
+        [
+          30,
+          34
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          22,
+          26
+        ]
+      ],
+      "min_cross_phase": 22,
+      "max_errors": 10,
+      "collisions": [],
+      "distinct_start_pairs": 73536
+    },
+    {
+      "k": 3,
+      "m": 3,
+      "length": 96,
+      "width": 4,
+      "bands": [
+        [
+          44,
+          52
+        ],
+        [
+          68,
+          76
+        ],
+        [
+          32,
+          40
+        ]
+      ],
+      "min_cross_phase": 32,
+      "max_errors": 15,
+      "collisions": [],
+      "distinct_start_pairs": 294528
+    },
+    {
+      "k": 3,
+      "m": 4,
+      "length": 128,
+      "width": 2,
+      "bands": [
+        [
+          62,
+          66
+        ],
+        [
+          94,
+          98
+        ],
+        [
+          46,
+          50
+        ]
+      ],
+      "min_cross_phase": 46,
+      "max_errors": 22,
+      "collisions": [],
+      "distinct_start_pairs": 294528
+    },
+    {
+      "k": 3,
+      "m": 5,
+      "length": 160,
+      "width": 4,
+      "bands": [
+        [
+          76,
+          84
+        ],
+        [
+          116,
+          124
+        ],
+        [
+          56,
+          64
+        ]
+      ],
+      "min_cross_phase": 56,
+      "max_errors": 27,
+      "collisions": [],
+      "distinct_start_pairs": 1178880
+    },
+    {
+      "k": 3,
+      "m": 6,
+      "length": 192,
+      "width": 4,
+      "bands": [
+        [
+          92,
+          100
+        ],
+        [
+          140,
+          148
+        ],
+        [
+          68,
+          76
+        ]
+      ],
+      "min_cross_phase": 68,
+      "max_errors": 33,
+      "collisions": [],
+      "distinct_start_pairs": 1178880
+    },
+    {
+      "k": 4,
+      "m": 1,
+      "length": 64,
+      "width": 2,
+      "bands": [
+        [
+          30,
+          34
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "min_cross_phase": 10,
+      "max_errors": 4,
+      "collisions": [],
+      "distinct_start_pairs": 73536
+    },
+    {
+      "k": 4,
+      "m": 2,
+      "length": 128,
+      "width": 2,
+      "bands": [
+        [
+          62,
+          66
+        ],
+        [
+          94,
+          98
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          22,
+          26
+        ]
+      ],
+      "min_cross_phase": 22,
+      "max_errors": 10,
+      "collisions": [],
+      "distinct_start_pairs": 294528
+    },
+    {
+      "k": 4,
+      "m": 3,
+      "length": 192,
+      "width": 4,
+      "bands": [
+        [
+          92,
+          100
+        ],
+        [
+          140,
+          148
+        ],
+        [
+          68,
+          76
+        ],
+        [
+          32,
+          40
+        ]
+      ],
+      "min_cross_phase": 32,
+      "max_errors": 15,
+      "collisions": [],
+      "distinct_start_pairs": 1178880
+    },
+    {
+      "k": 5,
+      "m": 1,
+      "length": 128,
+      "width": 2,
+      "bands": [
+        [
+          62,
+          66
+        ],
+        [
+          94,
+          98
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "min_cross_phase": 10,
+      "max_errors": 4,
+      "collisions": [],
+      "distinct_start_pairs": 294528
+    },
+    {
+      "k": 5,
+      "m": 2,
+      "length": 256,
+      "width": 2,
+      "bands": [
+        [
+          126,
+          130
+        ],
+        [
+          190,
+          194
+        ],
+        [
+          94,
+          98
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          22,
+          26
+        ]
+      ],
+      "min_cross_phase": 22,
+      "max_errors": 10,
+      "collisions": [],
+      "distinct_start_pairs": 1178880
+    },
+    {
+      "k": 6,
+      "m": 1,
+      "length": 256,
+      "width": 2,
+      "bands": [
+        [
+          126,
+          130
+        ],
+        [
+          190,
+          194
+        ],
+        [
+          94,
+          98
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          10,
+          14
+        ]
+      ],
+      "min_cross_phase": 10,
+      "max_errors": 4,
+      "collisions": [],
+      "distinct_start_pairs": 1178880
+    }
+  ],
+  "total_pairs": 7237920,
+  "example": {
+    "words": {
+      "3": "11001110010011101100011001001110",
+      "4": "10011100100111011000110010011101",
+      "12": "10011101100011001001110110011100",
+      "80": "11011000110010001101100111001000"
+    },
+    "ambiguous_observation": "11011000110010001001110110011100"
+  }
+}
