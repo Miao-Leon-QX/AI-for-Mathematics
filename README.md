@@ -2,7 +2,7 @@
 
 **Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [GitHub profile](https://github.com/Miao-Leon-QX)
 
-This repository collects Lean 4 formalizations of problems in elementary number theory. Each folder contains a mathematical note, proof sources, Python examples and local verification records.
+This repository collects Lean 4 formalizations of results in number theory and combinatorics on words. Each folder contains a mathematical note, proof sources, Python examples and local verification records.
 
 ## Projects
 
@@ -19,7 +19,7 @@ This repository collects Lean 4 formalizations of problems in elementary number 
 
 Open a project folder and follow its README from that directory. The Python examples use the standard library. The formal checks use Lean 4.33.1 and the dependencies documented for each project.
 
-The one-step results for A351871 are proved independently. The separate reduction of the orbit problem retains two hypotheses. For the other projects, the archived local checker verdicts concern the original statements. The additional theorems were checked directly in Lean.
+The one-step results for A351871 are proved independently. The separate reduction of the orbit problem retains two hypotheses. For A140831, A092506, A143772 and A005590, the archived project checker verdicts concern the original statements. Additional results were verified directly in Lean. The A014577 entry studies finite factors of the regular paperfolding word. It is a standalone Lean development related to the sequence discussed in the linked pull request.
 
 ## Public discussions
 

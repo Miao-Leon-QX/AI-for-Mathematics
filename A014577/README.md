@@ -1,8 +1,8 @@
 # Finite Hamming spectra and sharp phase recovery in the regular paperfolding word
 
-**Qixin Miao** · OEIS [A014577](https://oeis.org/A014577) · Reconstructed supplement, 26 December 2026
+**Qixin Miao** · [ORCID](https://orcid.org/0009-0003-8664-632X) · [OEIS A014577](https://oeis.org/A014577) · [Public discussion](https://github.com/lefttosolve2/open-math-agents/pull/42641#issuecomment-8122366782)
 
-This is a new implementation of a previously studied problem. The earlier files were unavailable at the time of assembly. This edition has its own source, examples and verification log. It has no associated public comment in this collection. The dragon-direction recurrence discussed in [Open Math Agents PR 42641](https://github.com/lefttosolve2/open-math-agents/pull/42641) is a different question about the same sequence.
+This project determines the attainable Hamming distances between finite factors of the regular paperfolding word and derives the sharp substitution threshold for recovering the starting phase. The [public comment](https://github.com/lefttosolve2/open-math-agents/pull/42641#issuecomment-8122366782) reports these results alongside the discussion of the dragon-direction recurrence in [Open Math Agents PR 42641](https://github.com/lefttosolve2/open-math-agents/pull/42641). The two questions concern the same sequence. This directory contains the independent [Lean development](proofs/Paperfolding.lean), [examples](examples.py) and [verification log](evidence/lean.txt).
 
 ## 1. A finite distance problem
 
